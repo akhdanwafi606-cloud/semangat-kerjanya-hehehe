@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semangat Kerja! 🎀💖</title>
+    <style>
+        /* Background tema cotton candy (pink pastel & biru muda) */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+            /* Menggunakan font yang lebih santai/imut */
+            font-family: 'Comic Sans MS', 'Quicksand', 'Varela Round', cursive, sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Styling untuk teks 3D Imut */
+        .text-3d {
+            font-size: 5vw;
+            color: #fff0f5; /* Warna putih kemerahan (Lavender Blush) */
+            text-align: center;
+            text-transform: uppercase;
+            line-height: 1.3;
+            letter-spacing: 2px;
+            z-index: 10;
+            
+            /* Efek 3D menggunakan tumpukan warna pink yang semakin gelap */
+            text-shadow: 
+                0 1px 0 #ff99c2,
+                0 2px 0 #ff80b3,
+                0 3px 0 #ff66a3,
+                0 4px 0 #ff4d94,
+                0 5px 0 #ff3385,
+                0 6px 0 #e62e77,
+                0 7px 0 #cc296a,
+                0 8px 15px rgba(255, 105, 180, 0.5),
+                0 15px 20px rgba(0, 0, 0, 0.1);
+            
+            /* Animasi teks goyang dan melayang */
+            animation: float-text 3s ease-in-out infinite;
+        }
+
+        /* Keyframes untuk teks */
+        @keyframes float-text {
+            0%, 100% {
+                transform: translateY(0px) rotate(-3deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(3deg);
+            }
+        }
+
+        /* Styling untuk elemen/emoji lucu yang melayang di background */
+        .emoji {
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.8;
+            animation: float-emoji ease-in-out infinite alternate;
+            z-index: 1;
+            /* Agar emoji tidak bisa diblok/diklik */
+            user-select: none; 
+        }
+
+        /* Posisi dan kecepatan animasi berbeda untuk tiap emoji */
+        .e1 { top: 15%; left: 20%; animation-duration: 3s; font-size: 4rem; }
+        .e2 { top: 70%; left: 15%; animation-duration: 5s; animation-delay: 1s; font-size: 3.5rem; }
+        .e3 { top: 20%; right: 20%; animation-duration: 4.5s; font-size: 3rem; }
+        .e4 { top: 70%; right: 15%; animation-duration: 3.5s; animation-delay: 0.5s; font-size: 4.5rem; }
+        .e5 { top: 40%; left: 5%; animation-duration: 4s; font-size: 2.5rem; }
+        .e6 { top: 50%; right: 5%; animation-duration: 5.5s; font-size: 3rem; }
+        .e7 { top: 10%; left: 50%; animation-duration: 6s; font-size: 2rem; }
+
+        /* Keyframes untuk emoji */
+        @keyframes float-emoji {
+            0% { transform: translateY(0) scale(1) rotate(0deg); }
+            100% { transform: translateY(-30px) scale(1.1) rotate(10deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="emoji e1">🌸</div>
+    <div class="emoji e2">🧸</div>
+    <div class="emoji e3">✨</div>
+    <div class="emoji e4">💖</div>
+    <div class="emoji e5">🎀</div>
+    <div class="emoji e6">☁️</div>
+    <div class="emoji e7">🦋</div>
+
+    <h1 class="text-3d">SEMANGAT<br>KERJA NYAAAA! ✧˖°</h1>
+
+</body>
+</html>
